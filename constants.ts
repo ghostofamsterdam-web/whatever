@@ -1,0 +1,1 @@
+export const VAULT_KEY = 'local_password_manager_vault';
